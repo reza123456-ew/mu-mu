@@ -1,0 +1,68 @@
+/* اضافه کردن فونت فارسی از گوگل */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap');
+
+h1 {
+    color :rgb(0, 0, 0)
+}
+
+
+body {
+    text-align: center;
+    font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+    background:linear-gradient(135deg,#e5d8e5,#30c881);
+    background-size:cover ;
+    min-height: 100vh;
+    color: rgb(0, 0, 0);
+    
+
+}
+
+header {
+    text-align: center;
+    padding: 80px 5px;
+    background:linear-gradient((22, 175, 114),rgb(42, 163, 123)) 
+}
+nav {
+    background: rgba(0, 0, 0, 0.989);
+    text-align: center;
+    padding: 15px 0;
+}
+
+nav a {
+    color: rgb(245, 245, 245);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffee02;
+    transform: scale(1.1);
+}
+p{
+padding: 60px 20px;
+text-align: center;
+background: rgba(255,255,255,0.05);
+margin: 20px auto;
+border-radius: 10px;
+width: 80%;
+}
+
+
+
+
+.gallery {
+  display: flex;
+  flex-direction: column; /* زیر هم */
+  align-items: center;
+  gap: 20px; /* فاصله بین عکس‌ها */
+}
+
+.gallery img {
+  width: 300px;              /* عکس‌ها کوچیک */
+  background-color: #fff8f8ee; /* بک‌گراند سفید فقط برای عکس */
+  padding: 10px;             /* فاصله عکس از بک‌گراند سفید */
+  border-radius: 20px;       /* گوشه‌های گرد */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* یه سایه ملایم */
+}
